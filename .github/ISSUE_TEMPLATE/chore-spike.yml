@@ -1,0 +1,39 @@
+name: Chore / Spike
+description: Technical debt, tooling, infrastructure task, or timeboxed research spike
+title: "[Chore]: "
+type: "Task"
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      description: "Use [Spike]: in the title if selecting Spike (Issue Type stays Task)."
+      options:
+        - Chore
+        - Spike (timeboxed research)
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What maintenance outcome or research question this task addresses.
+    validations:
+      required: true
+  - type: textarea
+    id: scope_timebox
+    attributes:
+      label: Scope / Timebox
+      description: Boundaries of the work, or strict timebox (e.g., 2 hours / 1 day) for spikes.
+    validations:
+      required: true
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Deliverables & Exit Criteria
+      description: Concrete outputs proving this chore or spike is complete.
+      value: |
+        - [ ] Deliverable / decision documented
+        - [ ] Verification (`pytest` / `ruff` / smoke check) completed
+    validations:
+      required: true

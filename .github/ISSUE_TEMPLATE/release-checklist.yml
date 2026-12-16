@@ -1,0 +1,42 @@
+name: Release Checklist
+description: Stage 4 release readiness, hardening, and deployment tracking
+title: "[Release]: v"
+type: "Task"
+body:
+  - type: input
+    id: target_version
+    attributes:
+      label: Target Version
+      description: Semantic version for this release (e.g., v0.1.0).
+      placeholder: "v0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: included_milestones
+    attributes:
+      label: Included Scope & Iterations
+      description: Sprint Iterations and key issues/PRs included in this release.
+      placeholder: "- Iteration: Sprint 1–3\n- Milestone: v0.1.0\n- Key highlights..."
+    validations:
+      required: true
+  - type: textarea
+    id: pre_release_checks
+    attributes:
+      label: Pre-Release Verification Checks
+      description: Hardening gates required before tagging and publishing a GitHub Release.
+      value: |
+        - [ ] Full `pytest`, `ruff`, and CI checks pass cleanly on `main`
+        - [ ] Zero open `P0` blockers remain for this release
+        - [ ] 3 consecutive clean unattended scheduled Databricks runs verified (zero unhandled errors, rate-limit hits, or duplicate rows)
+        - [ ] Power BI DirectQuery smoke check passed across sectors, ETFs, and watchlist stocks
+        - [ ] Release notes / `README.md` / methodology & ops docs updated
+        - [ ] Release record created in `lifecycle/releases/` and rollback steps verified
+    validations:
+      required: true
+  - type: textarea
+    id: deployment_notes
+    attributes:
+      label: Deployment & Smoke-Test Notes
+      description: Databricks Workflow schedule state, environment targets, or post-release verification details.
+    validations:
+      required: false
