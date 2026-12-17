@@ -35,9 +35,9 @@ GitHub Project #1 ([Stock Analysis Dashboard](https://github.com/orgs/BECodingSp
 
 | Field | Field ID | Values / Options | Meaning |
 | :--- | :--- | :--- | :--- |
-| **Status** | `PVTSSF_lADOFgDouc4Bv20vzht1ag4` | `Backlog` (`27392eb9`) | Product backlog item not yet pulled into a sprint |
-| | | `Sprint backlog` (`cee19389`) | Committed to the active sprint and awaiting start |
-| | | `Ready` (`e91f26af`) | Refined, estimated (`<= 8` pts), and ready to work on |
+| **Status** | `PVTSSF_lADOFgDouc4Bv20vzht1ag4` | `Not in milestone` (`TBD — add in Project #1`) | Deferred or future-release item not targeted for the current Release Milestone |
+| | | `Backlog` (`27392eb9`) | Current Release Milestone item not yet pulled into a sprint (unrefined or DoR-refined) |
+| | | `Sprint backlog` (`cee19389`) | DoR-verified, estimated (`<= 8` pts) item committed to the active sprint and awaiting start |
 | | | `In progress` (`ebc08dca`) | Actively being worked on (counted against `wip_limit`) |
 | | | `In review` (`335c0845`) | Implementation complete; awaiting PR merge or DoD check |
 | | | `Done` (`37305548`) | Verified against Definition of Done and closed |
@@ -53,7 +53,7 @@ GitHub Project #1 ([Stock Analysis Dashboard](https://github.com/orgs/BECodingSp
 
 ## Definition of Ready (DoR)
 
-An issue may only move to Project #1 Status `Ready` (`e91f26af`) and enter a Sprint Iteration when all of the following hold:
+An issue may only move to Project #1 Status `Sprint backlog` (`cee19389`) and enter a Sprint Iteration when all of the following hold:
 
 - [ ] Clear goal or user value is described in the issue body
 - [ ] Concrete, testable Acceptance Criteria checkboxes are written
