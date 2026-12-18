@@ -1,9 +1,9 @@
 # Agile Development Lifecycle Status
 
 ```yaml
-current_stage: "2. Inception"
+current_stage: "3. Iteration"
 target_release: "v0.1.0"
-last_updated: "2026-12-10"
+last_updated: "2026-12-17"
 active_cycle: 1
 ```
 
@@ -31,7 +31,7 @@ Stage deliverables (`lifecycle/concept/*`, `lifecycle/inception.md`, `lifecycle/
 - [x] System overview, tech stack, and initial `v0.1.0` roadmap documented in `lifecycle/inception.md`
 - [x] Key technical choices captured as ADRs under `lifecycle/adrs/`
 - [x] Local dev environment, CI/verification checks, issue tracker labels, and `scrum/config.md` DoD (synced from `lifecycle/concept/definition-of-done.md` if present) ready
-- [ ] MVP backlog seeded on GitHub Issues (imported from `lifecycle/concept/initial-backlog.md` and any open `feasibility-spikes.md` items if present) with enough `status:ready` (`<= 8` pts) stories for Sprint 1
+- [x] MVP backlog seeded on GitHub Issues (imported from `lifecycle/concept/initial-backlog.md` and any open `feasibility-spikes.md` items if present) with enough DoR-verified `Backlog` (`<= 8` pts) stories for Sprint 1
 
 ### Stage 3: Iteration (Solo Scrum)
 - [ ] Planned sprint(s) for `target_release` completed cleanly via `scrum-sprint-review-retro`
@@ -60,3 +60,4 @@ Stage deliverables (`lifecycle/concept/*`, `lifecycle/inception.md`, `lifecycle/
 | :--- | :--- | :--- | :--- |
 | 2026-12-10 | — | 1. Concept | Started Stage 1 Concept for US stock analysis dashboard (v0.1.0, 6-week solo MVP) |
 | 2026-12-10 | 1. Concept | 2. Inception | Stage 1 artifacts approved (product-vision.md, definition-of-done.md, initial-backlog.md); ready for Stage 2 Inception |
+| 2026-12-17 | 2. Inception | 3. Iteration | All Stage 2 exit gates met (ADRs, CI green on main, Project #1 & scrum/config.md synced, 8 DoR-verified Sprint 1 candidates = 17 pts); ready for Sprint 1 planning |
