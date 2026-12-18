@@ -35,7 +35,7 @@ GitHub Project #1 ([Stock Analysis Dashboard](https://github.com/orgs/BECodingSp
 
 | Field | Field ID | Values / Options | Meaning |
 | :--- | :--- | :--- | :--- |
-| **Status** | `PVTSSF_lADOFgDouc4Bv20vzht1ag4` | `Not in milestone` (`TBD — add in Project #1`) | Deferred or future-release item not targeted for the current Release Milestone |
+| **Status** | `PVTSSF_lADOFgDouc4Bv20vzht1ag4` | `Not in milestone` (`e91f26af`) | Deferred or future-release item not targeted for the current Release Milestone |
 | | | `Backlog` (`27392eb9`) | Current Release Milestone item not yet pulled into a sprint (unrefined or DoR-refined) |
 | | | `Sprint backlog` (`cee19389`) | DoR-verified, estimated (`<= 8` pts) item committed to the active sprint and awaiting start |
 | | | `In progress` (`ebc08dca`) | Actively being worked on (counted against `wip_limit`) |
