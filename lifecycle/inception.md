@@ -53,7 +53,7 @@ The `v0.1.0` platform combines a locally testable **Python 3.11+** analytics and
 ## Environment, Tooling & CI Readiness
 
 - [x] Repository transferred to `BECodingSpace/data-analysis-stock` (`main` pushed) and Release Milestone `v0.1.0` (due `2027-01-21`) created
-- [x] GitHub Project #1 ([Stock Analysis Dashboard](https://github.com/orgs/BECodingSpace/projects/1)) configured (`Status`: `Backlog → Sprint backlog → Ready → In progress → In review → Done`, `Priority`: `P0–P3`, `Estimate`, `Iteration`: 2-week Sprints) and Org Issue Types (`Epic`, `Story`, `Task`, `Bug`, `Feature`) enabled
+- [x] GitHub Project #1 ([Stock Analysis Dashboard](https://github.com/orgs/BECodingSpace/projects/1)) configured (`Status`: `Not in milestone → Backlog → Sprint backlog → In progress → In review → Done`, `Priority`: `P0–P3`, `Estimate`, `Iteration`: 2-week Sprints) and Org Issue Types (`Epic`, `Story`, `Task`, `Bug`, `Feature`) enabled
 - [x] `.github/` Issue & PR templates added to `data-analysis-stock`
 - [ ] Python project scaffolding (`pyproject.toml`, `uv`, `pytest`, `ruff`), `.env.example`, and GitHub Actions CI workflow configured
 - [ ] Reproducible local dev, Databricks connection, and Power BI DirectQuery setup documented in `README.md`
@@ -73,7 +73,7 @@ Record significant technical trade-offs using [0000-adr-template.md](./adrs/0000
 
 ## Initial Release Roadmap (`v0.1.0` MVP)
 
-> **Note:** Granular Epics, user stories, tasks, and estimates live exclusively in **GitHub Issues + Project #1** (`Backlog` / `Ready` / `Sprint backlog`), never duplicated here.
+> **Note:** Granular Epics, user stories, tasks, and estimates live exclusively in **GitHub Issues + Project #1** (`Not in milestone` / `Backlog` / `Sprint backlog`), never duplicated here.
 
 - **MVP Target (`v0.1.0`):** Deliver an unattended \$0-cost Databricks Medallion pipeline and Power BI DirectQuery dashboard by `2027-01-21` enabling comparison of US sectors, ETFs, and watchlist stocks alongside core risk/return metrics and trailing stop-loss vs. buy-and-hold simulations.
 - **High-Level Capabilities:**
@@ -86,5 +86,5 @@ Record significant technical trade-offs using [0000-adr-template.md](./adrs/0000
 
 - [x] Stage 1 [definition-of-done.md](./concept/definition-of-done.md) synced into [scrum/config.md](../scrum/config.md)
 - [x] Core MVP items (4 parent Epics + 14 sub-issues seeded from [initial-backlog.md](./concept/initial-backlog.md) and Inception setup chores) created on GitHub Issues (`v0.1.0` Milestone) and added to Project #1 (`Status = Backlog`)
-- [ ] At least 1–2 sprints worth of top-priority issues refined to `Ready` (`Estimate <= 8` in Project #1) via `scrum-backlog-grooming`
-- [ ] Ready to initialize **Sprint 1** via `scrum-sprint-planning`
+- [x] At least 1–2 sprints worth of top-priority issues refined to Definition of Ready in `Backlog` (`Estimate <= 8` in Project #1) via `scrum-backlog-grooming`
+- [x] Ready to initialize **Sprint 1** via `scrum-sprint-planning`
